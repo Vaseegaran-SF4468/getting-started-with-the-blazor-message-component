@@ -41,15 +41,20 @@ The sample provides a practical reference for displaying informational, success,
 
 1. Clone this repository.
 2. Open the repository folder in Visual Studio Code.
-3. Navigate to the project directory.
+3. Ensure you are in the repository root directory, where the `MyBlazorApp.csproj` file is located.
+4. Restore project dependencies:
 
 ```bash
-cd MyBlazorApp
 dotnet restore
+```
+
+5. Run the application:
+
+```bash
 dotnet run
 ```
 
-4. Open the URL displayed in the terminal after the application starts.
+6. Open the URL displayed in the terminal after the application starts.
 
 ## Project Structure
 
