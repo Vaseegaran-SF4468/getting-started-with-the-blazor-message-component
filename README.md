@@ -56,10 +56,6 @@ dotnet run
 
 6. Open the URL displayed in the terminal after the application starts.
 
-## Project Structure
-
-`Pages/Index.razor` - Primary sample page that accepts age input, validates the entered value, and conditionally displays the Syncfusion Message component.
-
 ## Support and Feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
